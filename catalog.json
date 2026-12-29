@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "name": "Nova 应用商店 · 云端目录",
+  "updated": "2026-12-29 12:28",
+  "apps": [
+    {
+      "id": "demo.notes",
+      "name": "便签",
+      "version": "1.3",
+      "versionCode": 4,
+      "description": "随手记便签：新建、编辑、删除，内容存在应用私有目录；多文件示例（HTML + CSS + JS + SVG）",
+      "changelog": [
+        "新建 / 编辑 / 删除便签，内容存在应用私有目录",
+        "列表空状态与全屏编辑页两套界面",
+        "多文件示例：HTML + CSS + JS + SVG"
+      ],
+      "glyph": "notes",
+      "color": "#E0A038",
+      "author": "Nova Samples",
+      "permissions": ["storage.read", "storage.write", "toast", "dialog"],
+      "tags": ["效率"],
+      "featured": true,
+      "new": false,
+      "size": "3.6 KB",
+      "package": "https://envs.sh/d2pU6v07.apml"
+    },
+    {
+      "id": "demo.draw",
+      "name": "画板",
+      "version": "1.3",
+      "versionCode": 4,
+      "description": "随手涂画画板：颜色、笔宽、撤销、清屏、保存为图片",
+      "changelog": [
+        "自由涂画，颜色与笔宽可选",
+        "撤销、清屏、保存为图片",
+        "包内自带 PNG 图标，系统按 22% 圆角裁切"
+      ],
+      "glyph": "draw",
+      "color": "#2FA36B",
+      "author": "Nova Samples",
+      "permissions": ["storage.write", "toast"],
+      "tags": ["创作"],
+      "featured": true,
+      "new": false,
+      "size": "7.9 KB",
+      "package": "https://envs.sh/fBubc3Xp.apml"
+    },
+    {
+      "id": "demo.calc",
+      "name": "计算器",
+      "version": "1.3",
+      "versionCode": 4,
+      "description": "四则运算、括号、百分比与历史记录，单文件轻量实现",
+      "changelog": [
+        "四则运算、括号优先级与百分比",
+        "历史记录可回看、可清空",
+        "单文件应用，安装包约 5 KB"
+      ],
+      "glyph": "calc",
+      "color": "#2F6FED",
+      "author": "Nova Samples",
+      "permissions": ["storage.read", "storage.write", "toast"],
+      "tags": ["工具"],
+      "featured": true,
+      "new": false,
+      "size": "2.6 KB",
+      "package": "https://envs.sh/AswAnBPe.apml"
+    },
+    {
+      "id": "app.deepseek",
+      "name": "DeepSeek",
+      "version": "1.0",
+      "versionCode": 1,
+      "description": "打开后自动进入 DeepSeek 登录页，网页交给系统浏览器 / 原生 WebView",
+      "changelog": [
+        "打开后自动进入 DeepSeek 登录页",
+        "网页由系统浏览器 / 原生 WebView 渲染"
+      ],
+      "glyph": "search",
+      "color": "#4D6BFE",
+      "author": "Nova Samples",
+      "permissions": ["network", "launch", "toast"],
+      "tags": ["网络", "AI"],
+      "featured": false,
+      "new": true,
+      "size": "1.9 KB",
+      "package": "https://envs.sh/sGjCVak5.apml"
+    },
+    {
+      "id": "demo.notify",
+      "name": "通知测试",
+      "version": "1.0",
+      "versionCode": 1,
+      "description": "测试系统通知：一键发通知，能看到通知去了哪儿、也能列出当前通知",
+      "changelog": [
+        "一键发系统通知，能看到通知去了哪儿",
+        "列出当前系统里的通知"
+      ],
+      "glyph": "notify",
+      "color": "#F59E0B",
+      "author": "Nova Samples",
+      "permissions": ["notify", "toast", "storage.read", "storage.write"],
+      "tags": ["示例"],
+      "featured": false,
+      "new": true,
+      "size": "2.7 KB",
+      "package": "https://envs.sh/h4oEyTjr.apml"
+    },
+    {
+      "id": "demo.browser",
+      "name": "轻浏览器",
+      "version": "1.3",
+      "versionCode": 4,
+      "description": "地址栏、必应/百度/谷歌搜索、快捷入口、书签与最近访问；外站交给系统浏览器渲染",
+      "changelog": [
+        "地址栏 + 必应 / 百度 / 谷歌搜索",
+        "快捷入口、书签与最近访问",
+        "外站交给系统浏览器渲染，不会被 X-Frame-Options 挡成白页"
+      ],
+      "glyph": "browser",
+      "color": "#3D7BF7",
+      "author": "Nova Samples",
+      "permissions": ["network", "storage.read", "storage.write", "toast", "launch"],
+      "tags": ["网络"],
+      "featured": false,
+      "new": false,
+      "size": "5.0 KB",
+      "package": "https://envs.sh/w0WGTFQ9.apml"
+    }
+  ],
+  "store": {
+    "id": "app.store",
+    "version": "1.0",
+    "versionCode": 10,
+    "changelog": [
+      "商店自身也走这条通道升级：目录里把 versionCode 改大，老版本打开就会出现更新横幅"
+    ],
+    "package": "https://envs.sh/WboCZxiK.apml"
+  }
+}
